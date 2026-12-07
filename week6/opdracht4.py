@@ -13,5 +13,4 @@ class Persoon:
         print(f"Hoi ik ben {self.lengte}m lang!")
 
 Persoon("Daniël", "21", "1.67").info()
-
 Persoon("Daniël", "21", "1.67").begroet()
