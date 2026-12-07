@@ -12,9 +12,6 @@ class Persoon:
         print(f"Hoi ik ben {self.leeftijd} jaar oud!")
         print(f"Hoi ik ben {self.lengte}m lang!")
 
+Persoon("Daniël", "21", "1.67").info()
 
-nm = Persoon("Daniël", "21", "1.67")
-nm.info()
-
-bg = Persoon("Daniël", "21", "1.67")
-bg.begroet()
+Persoon("Daniël", "21", "1.67").begroet()
